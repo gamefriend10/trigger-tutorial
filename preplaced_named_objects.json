@@ -1,0 +1,21 @@
+{
+  "5B81B1DD-4599-7A75-81A3-70B61197B762": {
+    "facing": 1610612764,
+    "kind": "_Unit_Amara0",
+    "player": 1,
+    "position": [
+      21947,
+      -24258
+    ]
+  },
+  "D5198A3B-475E-5247-57E9-1CA4F1563BE9": {
+    "facing": 1610612764,
+    "kind": "_WorldPointBlack0",
+    "player": 1,
+    "position": [
+      165840,
+      -28400
+    ]
+  },
+  "version": 1
+}

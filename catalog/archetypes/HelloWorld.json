@@ -1,0 +1,98 @@
+﻿{
+  "actions": [
+    {
+      "function_id": "UI_SendChatMessage",
+      "guid": "ABD7603C4D6A289A4A29BDA4FC1EEF16",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "Text_ToText",
+                "guid": "3FC1FE564D7B4DBE02B3289E5C349D32",
+                "parameters": [
+                  {
+                    "expressions": [
+                      {
+                        "guid": "80BA18804E4C5666DFDE2389B1241EDA",
+                        "type": "Value",
+                        "value": {
+                          "guid": "6852314E419F01B121A6619CC1BED854",
+                          "type": {
+                            "directive": "FunctionType",
+                            "implements": "",
+                            "inner_type": "",
+                            "param_id": "",
+                            "sub_directive": "None",
+                            "tags": [
+                              "to_text"
+                            ],
+                            "type": "String"
+                          },
+                          "value": "Hello World!"
+                        }
+                      }
+                    ],
+                    "guid": "B2EF6C9A445CE4687B909F807B80E744",
+                    "id": "value"
+                  }
+                ]
+              },
+              "guid": "5AB3FB7045D1848C0BF7068C7139703F",
+              "type": "Function"
+            }
+          ],
+          "guid": "73F012674318988D66FD44BF8EDEBAE0",
+          "id": "message"
+        },
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "PlayerGroup_GetAllPlayers",
+                "guid": "0725CAEA4BC0756F33AD0CAD48FC7487"
+              },
+              "guid": "31FB63974AE234EAFDA5C8B91A93E52B",
+              "type": "Function"
+            }
+          ],
+          "guid": "8C81C14E4FD750A46C778992106E7325",
+          "id": "group"
+        }
+      ]
+    }
+  ],
+  "based_on": "Trigger",
+  "enabled": false,
+  "events": [
+    {
+      "function_id": "Timer_OnTimeElapsed",
+      "guid": "AF7FA76F43970AA53B1CA197C72D4D05",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "DEC016D0497F765D4722BFB016AE5010",
+              "type": "Value",
+              "value": {
+                "guid": "7E3C579947E1839C0A8207B8BF02737F",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Time"
+                },
+                "value": "1.0"
+              }
+            }
+          ],
+          "guid": "20200C62446CDF88A0C658A0E9B93DE1",
+          "id": "duration"
+        }
+      ]
+    }
+  ],
+  "id": "HelloWorld"
+}

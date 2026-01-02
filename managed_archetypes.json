@@ -1,0 +1,14 @@
+﻿{
+  "map": {
+    "_Unit_Amara0": {
+      "based_on": "Unit_Amara",
+      "id": "_Unit_Amara0",
+      "placed_name": "Hero"
+    },
+    "_WorldPointBlack0": {
+      "based_on": "WorldPointBlack",
+      "id": "_WorldPointBlack0",
+      "placed_name": "SpawnPoint"
+    }
+  }
+}

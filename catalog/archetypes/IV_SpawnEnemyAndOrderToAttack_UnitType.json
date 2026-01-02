@@ -1,0 +1,23 @@
+﻿{
+  "based_on": "GlobalVariable",
+  "id": "IV_SpawnEnemyAndOrderToAttack_UnitType",
+  "initial_values": [
+    {
+      "guid": "1357AE404F6D1D9A8BF5B6A7C6F60718",
+      "preset": {
+        "guid": "DD5F0B334E09EBEC3E00EA9CEFD106F9",
+        "preset_id": "TypeRef_NoTypeRef",
+        "value_id": "none"
+      },
+      "type": "Preset"
+    }
+  ],
+  "type": {
+    "directive": "TypeRef",
+    "implements": "",
+    "inner_type": "",
+    "param_id": "",
+    "sub_directive": "None",
+    "type": "UnitData"
+  }
+}

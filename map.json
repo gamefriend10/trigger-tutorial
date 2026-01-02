@@ -1,0 +1,14 @@
+{
+  "description": "",
+  "dimensions": [
+    160,
+    160
+  ],
+  "game_mode": "Melee",
+  "gameplay_level_name": "BasicStartingLevel",
+  "id": "d794a893-4683-0933-b4cd-458ac77beaea",
+  "map_name": "Unititled Map",
+  "map_tags": [],
+  "version": "1.0.0",
+  "visibility": "Hidden"
+}

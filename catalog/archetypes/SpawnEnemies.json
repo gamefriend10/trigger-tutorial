@@ -1,0 +1,266 @@
+﻿{
+  "actions": [
+    {
+      "function_id": "Variable_SetVariable",
+      "guid": "AF5D6E394F5F1C3EFA4AD896F742C0C8",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "6116B52543A7CE500F453687DD03DE35",
+              "type": "Variable",
+              "variable": {
+                "guid": "27992D524A696F62FBCB6CB2C38873FE",
+                "variable_id": "IV_SpawnEnemyAndOrderToAttack_UnitType"
+              }
+            }
+          ],
+          "guid": "EBFFB26A4329C011A9674FAD20D909FD",
+          "id": "variable"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "A368B59142F958700B31188E68520E74",
+              "type": "Value",
+              "value": {
+                "guid": "0CF70A08477C6AFC644637A93BEE6E36",
+                "type": {
+                  "directive": "TypeRef",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "UnitData"
+                },
+                "value": "Fiend"
+              }
+            }
+          ],
+          "guid": "A238BF264BD83E9FDEB476BC09B3E3AE",
+          "id": "value"
+        }
+      ]
+    },
+    {
+      "function_id": "Trigger_Run",
+      "guid": "6CFFC1774F2625372C6671AD148043E7",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "548A9FAB450F28A3B7DBADB8821358F5",
+              "type": "Value",
+              "value": {
+                "guid": "488AA616419FAC59C60D2FB7939D651B",
+                "type": {
+                  "directive": "TypeRef",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Trigger"
+                },
+                "value": "SpawnEnemyAndOrderToAttack"
+              }
+            }
+          ],
+          "guid": "85167EFE46EF45D9C619B3AD1D35BA52",
+          "id": "trigger"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "FBDDE5D549EFF9AEA055829E3E5AFA03",
+              "preset": {
+                "guid": "BD6178AC4358612DB4710286CCAEC335",
+                "preset_id": "Trigger_CheckIgnoreConditions",
+                "value_id": "check"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "1B56CFB040418C0751F5D0B62FF69766",
+          "id": "conditions"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "6E7838D6442D6904807A2CB75ED25D83",
+              "preset": {
+                "guid": "A48208834BCC947FFDEB84B72648AFE2",
+                "preset_id": "Trigger_WaitDontWait",
+                "value_id": "nowait"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "C481273644DE54E6264F5F85085BA846",
+          "id": "wait"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "C89DDC4F4A59E8C27642EF8755721FF4",
+              "preset": {
+                "guid": "875AEB3C476628E44CD617826209390D",
+                "preset_id": "Time_Forever",
+                "value_id": "forever"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "131D39434AD5AE7D582F48901A4B5EC7",
+          "id": "timeout"
+        }
+      ]
+    },
+    {
+      "function_id": "Variable_SetVariable",
+      "guid": "FCC0B8D543A482DB3EB1D9BFCD9E04E2",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "2A73E74041DE1BAE24CDD9A74432650A",
+              "type": "Variable",
+              "variable": {
+                "guid": "79C486C54892CAE8411238BB42771685",
+                "variable_id": "IV_SpawnEnemyAndOrderToAttack_UnitType"
+              }
+            }
+          ],
+          "guid": "51ADEEE0436FF295888A9193C66A1B61",
+          "id": "variable"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "72EFAF3F4914390832F135836742BC36",
+              "type": "Value",
+              "value": {
+                "guid": "5EF07E7C452684EC43F5208345BB0259",
+                "type": {
+                  "directive": "TypeRef",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "UnitData"
+                },
+                "value": "Brute"
+              }
+            }
+          ],
+          "guid": "95BF926448EA2105A2FBE0B11EC55608",
+          "id": "value"
+        }
+      ]
+    },
+    {
+      "function_id": "Trigger_Run",
+      "guid": "B21635A741D09380419853AC63A3E0FC",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "3EF736154FE510D06262CCB7CACE2A2F",
+              "type": "Value",
+              "value": {
+                "guid": "4D8B986E4EA774C9CF9AE58854435A2F",
+                "type": {
+                  "directive": "TypeRef",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Trigger"
+                },
+                "value": "SpawnEnemyAndOrderToAttack"
+              }
+            }
+          ],
+          "guid": "F35764C7403C23F6E5532D868D29F54B",
+          "id": "trigger"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "A56667FA45C4A70383884CB6B60FB7B4",
+              "preset": {
+                "guid": "3F135374426B00A22E5216AF5BE65B51",
+                "preset_id": "Trigger_CheckIgnoreConditions",
+                "value_id": "check"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "8CCC3FEF4CAE19AB93B5EF8D488AF227",
+          "id": "conditions"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "C44F4C4B4BE78ED905C723BDE253113F",
+              "preset": {
+                "guid": "7A49C9354FB8910C713C30BB930BADCC",
+                "preset_id": "Trigger_WaitDontWait",
+                "value_id": "nowait"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "110BFFC14862C6E3C330E8AD5837097E",
+          "id": "wait"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "332D5BEF4C4FC88B6BDED4897916FEE2",
+              "preset": {
+                "guid": "CC1C49F843947A2E867A8F8642218F8B",
+                "preset_id": "Time_Forever",
+                "value_id": "forever"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "E3CC9B494FC0652A8C1AD88DFA891412",
+          "id": "timeout"
+        }
+      ]
+    }
+  ],
+  "based_on": "Trigger",
+  "events": [
+    {
+      "function_id": "Timer_OnPeriodicEvent",
+      "guid": "2C6738C04E5A67330B687BA6980ABE22",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "4798AB864DC3F5C8D20CC0AE2521D172",
+              "type": "Value",
+              "value": {
+                "guid": "850F293A42C4B7B397B9D299C6BC6EE5",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Time"
+                },
+                "value": "3.0"
+              }
+            }
+          ],
+          "guid": "38D355E347A7C473480A0E9558B2A396",
+          "id": "duration"
+        }
+      ]
+    }
+  ],
+  "id": "SpawnEnemies"
+}

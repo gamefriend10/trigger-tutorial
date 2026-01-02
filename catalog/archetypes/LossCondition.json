@@ -1,0 +1,162 @@
+﻿{
+  "actions": [
+    {
+      "function_id": "Game_EndGameForPlayer",
+      "guid": "90A3B4524CD4F552AA7C10B4CDAA79D7",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "202E5512415B1DDDD0AE6399B5E95A81",
+              "type": "Value",
+              "value": {
+                "guid": "C374720344A57A3FB47751AFCB07B524",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Player"
+                },
+                "value": "1"
+              }
+            }
+          ],
+          "guid": "D8E8079241FF6E1C98B74C990C0FDC1A",
+          "id": "player"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "109EA8394D3E87C165ECD9BB2BFFC55B",
+              "preset": {
+                "guid": "81CB1B1D4E1B0E9B0875318C3A507181",
+                "preset_id": "Game_GameOverType",
+                "value_id": "defeat"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "DD667B6B47039303B4F285A0A9357C9F",
+          "id": "outcome"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "E52240D046F40E52C2FE5B98F209F54A",
+              "preset": {
+                "guid": "D99E1DA6404EDD3442D0BDB911C0810F",
+                "preset_id": "Game_KickDontKick",
+                "value_id": "kick"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "CBB199B44C2A6A7438D75ABC3AAA00A7",
+          "id": "kick"
+        }
+      ]
+    }
+  ],
+  "based_on": "Trigger",
+  "conditions": [
+    {
+      "function_id": "Logic_Comparison",
+      "guid": "D87D5BFE4FED6F4777DB2D9E563A19AC",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "Unit_GetOwningPlayer",
+                "guid": "FC5BF3FD42A34AE9BDD46BB49E91DEFF",
+                "parameters": [
+                  {
+                    "expressions": [
+                      {
+                        "function": {
+                          "function_id": "Unit_GetTriggeringUnit",
+                          "guid": "2A33590B49DDD73E4DFC4786D3F31267"
+                        },
+                        "guid": "E5C0209B43B32BA39A4AFB8A4F524423",
+                        "type": "Function"
+                      }
+                    ],
+                    "guid": "D19B50D643C6F8452B610AA916E48EB4",
+                    "id": "unit"
+                  }
+                ]
+              },
+              "guid": "7D4E505747383941FD7944882CEDE43B",
+              "type": "Function"
+            }
+          ],
+          "guid": "F37CC1194BFE42E381DA07AF45F9FCC2",
+          "id": "value1"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "41767B884DC13B50F9FFB2AF0BB8A1C0",
+              "preset": {
+                "guid": "14B3EA174843C2CC317B9FB832C88713",
+                "preset_id": "Logic_ComparisonOperator",
+                "value_id": "eq"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "F0263C9241B8A997EA81BD99D304B94D",
+          "id": "op"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "84C685D34FA830D36EE44C98664286F7",
+              "type": "Value",
+              "value": {
+                "guid": "569A113B4C47BEB7165027A8C83E7971",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Player"
+                },
+                "value": "1"
+              }
+            }
+          ],
+          "guid": "2B65C46E4D61C8611D4DD3BBB858D6C9",
+          "id": "value2"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "function_id": "Unit_OnKilled",
+      "guid": "7365B58E45E31CD0F94BFBADE8C0597E",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "06F5D2A7471497D36D291F8D1567A811",
+              "preset": {
+                "guid": "009AE1EB4FEDB93496127E9BB2D59A2E",
+                "preset_id": "Unit_AnyUnit",
+                "value_id": "any"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "20A8808840D7B0C89CE02DA029A86BD5",
+          "id": "unit"
+        }
+      ]
+    }
+  ],
+  "id": "LossCondition"
+}

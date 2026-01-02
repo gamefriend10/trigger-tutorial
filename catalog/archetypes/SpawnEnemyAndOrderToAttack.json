@@ -1,0 +1,322 @@
+﻿{
+  "actions": [
+    {
+      "function_id": "Unit_CreateUnit",
+      "guid": "271F27064DBC10F01F069080B883EAFA",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "77FC0B1145D19B1A5E6CF88994ADF88C",
+              "type": "Value",
+              "value": {
+                "guid": "4F1176ED4C739A3B431D7E9B2A9827CC",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Integer"
+                },
+                "value": "2"
+              }
+            }
+          ],
+          "guid": "A853BAA042B4013BE152A5A793AA3DF7",
+          "id": "count"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "FFB327E848756B8396AFF2BC2B43D898",
+              "type": "Variable",
+              "variable": {
+                "guid": "CC1813434C6E0C5E32298FAACD39853C",
+                "variable_id": "IV_SpawnEnemyAndOrderToAttack_UnitType"
+              }
+            }
+          ],
+          "guid": "4D9AABC04C6C384569D4EAA068BE0A62",
+          "id": "unit_data"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "0DC4475E46D67E234BFDB7BB160F1E8E",
+              "type": "Value",
+              "value": {
+                "guid": "D4478AC14369DB683ECBD5A75C64EC30",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Player"
+                },
+                "value": "2"
+              }
+            }
+          ],
+          "guid": "4C8A491843E546C01A38B5A78AAFCA23",
+          "id": "player"
+        },
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "Actor_GetPosition",
+                "guid": "0786BF904EA8349FAE5043BA2C55E036",
+                "parameters": [
+                  {
+                    "expressions": [
+                      {
+                        "function": {
+                          "function_id": "Point_GetPointFromPlacedName",
+                          "guid": "19E37DC14DD899993C349BBCFCD6362A",
+                          "parameters": [
+                            {
+                              "expressions": [
+                                {
+                                  "guid": "342ACF874A462E63D012CA912BC92152",
+                                  "type": "Value",
+                                  "value": {
+                                    "guid": "665A895C40434F34A05EC384829B4915",
+                                    "type": {
+                                      "directive": "FunctionType",
+                                      "implements": "",
+                                      "inner_type": "",
+                                      "param_id": "",
+                                      "sub_directive": "None",
+                                      "type": "String"
+                                    },
+                                    "value": "SpawnPoint"
+                                  }
+                                }
+                              ],
+                              "guid": "3669143342BC7855C4FDACBA6C9FF624",
+                              "id": "name"
+                            }
+                          ]
+                        },
+                        "guid": "F1BBE38A40C2208878AEDBA4365F5B9D",
+                        "type": "Function"
+                      }
+                    ],
+                    "guid": "F4BF0C2044C1E7457C6E3E97BE180B56",
+                    "id": "actor"
+                  }
+                ]
+              },
+              "guid": "9E0B86B34F8E636CF7F3C697FCA9F82F",
+              "type": "Function"
+            }
+          ],
+          "guid": "508BB1CD4A19AB7B472FD69990E5B059",
+          "id": "position"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "B043421849EF0E23D9AE5888F6205692",
+              "type": "Value",
+              "value": {
+                "guid": "CEA207F845E651EEDCF2C0AFE4EAC087",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Boolean"
+                },
+                "value": "false"
+              }
+            }
+          ],
+          "guid": "2E18CDC34D14DD8F68A1E493B5204A43",
+          "id": "force_position"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "EAE623854E16B1C149DF06834CBA774F",
+              "type": "Value",
+              "value": {
+                "guid": "A9B119D04E413AA708DE92B56F02EED2",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Degrees"
+                },
+                "value": "0"
+              }
+            }
+          ],
+          "guid": "2568895548DB4409467076B249DF94E0",
+          "id": "facing"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "3938365E4163465BB21BDEA2B86CA6CE",
+              "type": "Value",
+              "value": {
+                "guid": "B55FBA094287016090C2D3A7B712B2DF",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Boolean"
+                },
+                "value": "false"
+              }
+            }
+          ],
+          "guid": "3542D8F14AF1B34691D32D80A095383A",
+          "id": "birth"
+        }
+      ]
+    },
+    {
+      "function_id": "UnitGroup_IssueOrderTargetingEntity",
+      "guid": "6E408F2A4AF8815D9782AD830B820780",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "UnitGroup_GetLastCreatedUnits",
+                "guid": "3D5BCC944F61E965CC9E7D8009BE1FDD"
+              },
+              "guid": "113D148A4D8DB52C10D2FABEB7A51B2C",
+              "type": "Function"
+            }
+          ],
+          "guid": "501CBB5A435882DA4F70CCA0B8252FB9",
+          "id": "unit_group"
+        },
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "Unit_GetUnitFromPlacedName",
+                "guid": "9329665E40CFEE3700826B956FA801FC",
+                "parameters": [
+                  {
+                    "expressions": [
+                      {
+                        "guid": "484D88EE43110D741F95DB99F5A1A03A",
+                        "preset": {
+                          "guid": "9FA1D41B44459AA6ED384D8DC9715ACF",
+                          "preset_id": "Player_AnyPlayer",
+                          "value_id": "any"
+                        },
+                        "type": "Preset"
+                      }
+                    ],
+                    "guid": "BDB145894A4735916CB219919CA71C8F",
+                    "id": "player"
+                  },
+                  {
+                    "expressions": [
+                      {
+                        "guid": "5205EE8542D5E150D0D1FAA35501A7C2",
+                        "type": "Value",
+                        "value": {
+                          "guid": "C6F76735415E6A31E942919B2B1C256D",
+                          "type": {
+                            "directive": "FunctionType",
+                            "implements": "",
+                            "inner_type": "",
+                            "param_id": "",
+                            "sub_directive": "None",
+                            "type": "String"
+                          },
+                          "value": "Hero"
+                        }
+                      }
+                    ],
+                    "guid": "FCE9FAF4450DA0FEE02096A0ADDDE98F",
+                    "id": "name"
+                  }
+                ]
+              },
+              "guid": "2CF97DD44A782FE967B41BB066912129",
+              "type": "Function"
+            }
+          ],
+          "guid": "0B9F81054A1CC892CC170CB29245B325",
+          "id": "target_entity"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "BCF3E7414763F887BA11F593414C08AD",
+              "type": "Value",
+              "value": {
+                "guid": "E44EA1524AEC74B65ED97C8BC84D9AF1",
+                "type": {
+                  "directive": "TypeRef",
+                  "implements": "ability_data",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": ""
+                },
+                "value": "attackData"
+              }
+            }
+          ],
+          "guid": "CE8312D84066DF23F1B505AFDB2E1E9D",
+          "id": "order"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "1AC61D63479360DE032CC5B9FAB9C542",
+              "type": "Value",
+              "value": {
+                "guid": "1484AFE3423DB7DD021C968933F691B2",
+                "type": {
+                  "directive": "FunctionType",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Integer"
+                },
+                "value": "0"
+              }
+            }
+          ],
+          "guid": "3EA74AE44E07EEA9F56788A680110C68",
+          "id": "order_index"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "8BB6400E464CE6427333BF8996C0A1C1",
+              "preset": {
+                "guid": "C56C38F44879D75E868FF09CD6F11E00",
+                "preset_id": "Unit_OrderQueueOptions",
+                "value_id": "replace"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "7DCF6DA34FBD80347BFF31B24A773536",
+          "id": "queue_order"
+        }
+      ]
+    }
+  ],
+  "based_on": "Trigger",
+  "id": "SpawnEnemyAndOrderToAttack"
+}

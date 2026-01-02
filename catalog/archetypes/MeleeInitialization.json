@@ -1,0 +1,182 @@
+﻿{
+  "actions": [
+    {
+      "function_id": "Game_SpawnStartingUnits",
+      "guid": "ECD0C7FD4493A7962E403189754DD80A",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "PlayerGroup_GetAllPlayers",
+                "guid": "CD4BCED24CD3751942F78AAB003582D6"
+              },
+              "guid": "163124C04E4CBE336D3A7C82EDF99A6E",
+              "type": "Function"
+            }
+          ],
+          "guid": "FE6805F94750192546C33C8943A1009E",
+          "id": "player_group"
+        }
+      ]
+    },
+    {
+      "function_id": "Game_SpawnTopBar",
+      "guid": "1A833D484D1EA56D6B18BAAE89995EE4",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "PlayerGroup_GetAllPlayers",
+                "guid": "A1BBF9C24CD32A38B458B495D22A1C49"
+              },
+              "guid": "1F54B92B4B767EE225BF228429126B61",
+              "type": "Function"
+            }
+          ],
+          "guid": "83B3D0564DB8256CAC469E9AD4968F61",
+          "id": "player_group"
+        }
+      ]
+    },
+    {
+      "function_id": "Game_SetStartingResources",
+      "guid": "21182A574C86FFA1A0FED6B9AF6DDA44",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "function": {
+                "function_id": "PlayerGroup_GetAllPlayers",
+                "guid": "54B3B4624BD898D100C7FFA4FFD6825F"
+              },
+              "guid": "FC15EE3B459A76BABE196691C6682870",
+              "type": "Function"
+            }
+          ],
+          "guid": "508C97DC4E81ED3F6DE739B9C04A655C",
+          "id": "player_group"
+        }
+      ]
+    },
+    {
+      "function_id": "Game_ActivateEliminationWinCondition",
+      "guid": "15EDFA044831EB3B41472983AA1221C3",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "065D0F7243DB1BEC34CFBE94243275E5",
+              "preset": {
+                "guid": "1F53DEFB47380A5B8F97128D24CDC12F",
+                "preset_id": "Game_EndCondition",
+                "value_id": "team_battle"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "F55379F4440287C589BA3BB063A8E37A",
+          "id": "win_condition"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "2A46E5474B7BC2F08044AEBAD88B6D49",
+              "preset": {
+                "guid": "F9D946BD4BBDA3EFC958E4A99D065D22",
+                "preset_id": "Preset_OnOff",
+                "value_id": "on"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "3D45AC9E4E48EED494D98A80AD7F1610",
+          "id": "toggle_structure_elimination"
+        }
+      ]
+    },
+    {
+      "function_id": "Trigger_Run",
+      "guid": "D330D0784E591044066675AEBCFE2A2B",
+      "parameters": [
+        {
+          "expressions": [
+            {
+              "guid": "0D81D30B4C39C51FA3EFEABE2CC3ED7C",
+              "type": "Value",
+              "value": {
+                "guid": "A8E857844D93D450EE4A38AC9E7A2F92",
+                "type": {
+                  "directive": "TypeRef",
+                  "implements": "",
+                  "inner_type": "",
+                  "param_id": "",
+                  "sub_directive": "None",
+                  "type": "Trigger"
+                },
+                "value": "Init_StormgateObjectives"
+              }
+            }
+          ],
+          "guid": "284E76AD4394335F7D024399C7B05292",
+          "id": "trigger"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "117436054B4C7D504165E9A7EF2BF908",
+              "preset": {
+                "guid": "A5B63412427838F4E9771EBB05AFD065",
+                "preset_id": "Trigger_CheckIgnoreConditions",
+                "value_id": "check"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "5619180E4D621C7A1654A8B3A6CE8B36",
+          "id": "conditions"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "78ECC2C74C4441889B2C33893FD149E6",
+              "preset": {
+                "guid": "4E8018A44F2ADD4E23CB5B9A70719D27",
+                "preset_id": "Trigger_WaitDontWait",
+                "value_id": "nowait"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "A8901E4E4D13A65550ED8282804C40C6",
+          "id": "wait"
+        },
+        {
+          "expressions": [
+            {
+              "guid": "E02D7438473267243DD0F1BCD6F43E8A",
+              "preset": {
+                "guid": "BB14E349497290534020258BFB878C32",
+                "preset_id": "Time_Forever",
+                "value_id": "forever"
+              },
+              "type": "Preset"
+            }
+          ],
+          "guid": "EDF637444EB39EF48C24B59207694173",
+          "id": "timeout"
+        }
+      ]
+    }
+  ],
+  "based_on": "Trigger",
+  "enabled": false,
+  "events": [
+    {
+      "function_id": "Game_OnMapInitialization",
+      "guid": "12A47CB040C6F369753BE7B865DBEAD3"
+    }
+  ],
+  "id": "MeleeInitialization"
+}
